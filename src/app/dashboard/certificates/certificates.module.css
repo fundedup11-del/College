@@ -1,0 +1,90 @@
+﻿.page{display:flex;flex-direction:column;gap:2rem}
+.header{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.title{font-size:1.75rem;font-weight:900;font-family:"Inter",sans-serif}
+.subtitle{font-size:0.92rem;color:var(--text-secondary);margin-top:0.3rem}
+.sectionLabel{font-size:1rem;font-weight:700;font-family:"Inter",sans-serif;margin-bottom:1.25rem}
+.issuedSection{display:flex;flex-direction:column;gap:1.25rem}
+.certGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
+.certCard{display:flex;flex-direction:column;gap:1rem}
+
+/* ===== PURE CSS CERTIFICATE PREVIEW ===== */
+.certTemplateWrapper {
+  width: 100%;
+  aspect-ratio: 1.414;
+  background: #0b1d3a;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  border-radius: 4px;
+}
+
+.certTemplateWrapper::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1.5px solid #c9a84c;
+  z-index: 2;
+  pointer-events: none;
+}
+.certTemplateWrapper::after {
+  content: "";
+  position: absolute;
+  inset: 11px;
+  border: 0.5px solid rgba(201,168,76,0.35);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.certCornerTL,.certCornerTR,.certCornerBL,.certCornerBR{position:absolute;z-index:3;}
+.certCornerTL{top:0;left:0;width:18px;height:18px;border-top:5px solid #c9a84c;border-left:5px solid #c9a84c;}
+.certCornerTR{top:0;right:0;width:18px;height:18px;border-top:5px solid #c9a84c;border-right:5px solid #c9a84c;}
+.certCornerBL{bottom:0;left:0;width:18px;height:18px;border-bottom:5px solid #c9a84c;border-left:5px solid #c9a84c;}
+.certCornerBR{bottom:0;right:0;width:18px;height:18px;border-bottom:5px solid #c9a84c;border-right:5px solid #c9a84c;}
+
+.certBg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%, #12306b 0%, #0b1d3a 65%, #071229 100%);z-index:0;}
+.certTopBar{position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#8b6914,#c9a84c,#f0d078,#c9a84c,#8b6914);z-index:3;}
+.certBottomBar{position:absolute;bottom:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#8b6914,#c9a84c,#f0d078,#c9a84c,#8b6914);z-index:3;}
+
+.certInner{
+  position:absolute;
+  inset:16px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  z-index:5;
+  padding:2% 4%;
+  gap:0;
+}
+
+/* HEADER */
+.certHeader{display:flex;flex-direction:column;align-items:center;gap:0.2rem;width:100%;}
+.certLogoImg{width:40px;height:40px;object-fit:contain;border-radius:50%;background:#fff;padding:2px;}
+.certOrgName{font-family:"Inter",sans-serif;font-size:0.75rem;font-weight:900;letter-spacing:0.3em;color:#c9a84c;text-transform:uppercase;}
+.certOrgTagline{font-size:0.42rem;color:rgba(201,168,76,0.6);letter-spacing:0.18em;text-transform:uppercase;}
+.certDivider{width:55%;height:1px;background:linear-gradient(90deg,transparent,#c9a84c,transparent);margin:0.2rem auto;}
+.certMainTitle{font-family:"Playfair Display",serif;font-size:1.35rem;font-weight:700;color:#fff;letter-spacing:0.1em;text-transform:uppercase;text-align:center;}
+
+/* BODY */
+.certBody{display:flex;flex-direction:column;align-items:center;text-align:center;width:100%;gap:0.3rem;}
+.certPresentedTo{font-size:0.48rem;color:rgba(255,255,255,0.6);letter-spacing:0.18em;text-transform:uppercase;}
+.certStudentName{font-family:"Great Vibes",cursive;font-size:2.4rem;color:#f0d078;line-height:1.1;text-shadow:0 2px 8px rgba(201,168,76,0.3);}
+.certCompletedText{font-size:0.44rem;color:rgba(255,255,255,0.6);letter-spacing:0.12em;text-transform:uppercase;}
+.certCourseName{font-family:"Playfair Display",serif;font-size:0.75rem;font-weight:700;color:#fff;max-width:80%;line-height:1.4;}
+
+/* FOOTER */
+.certFooter{display:flex;align-items:center;justify-content:space-between;width:100%;padding:0 4%;}
+.certFooterItem{display:flex;flex-direction:column;align-items:center;gap:0.2rem;min-width:90px;}
+.certSignature{font-family:"Great Vibes",cursive;font-size:1.3rem;color:#f0d078;border-bottom:1px solid rgba(201,168,76,0.5);padding-bottom:2px;min-width:90px;text-align:center;}
+.certDate{font-family:"Inter",sans-serif;font-size:0.58rem;font-weight:600;color:#fff;border-bottom:1px solid rgba(201,168,76,0.5);padding-bottom:2px;min-width:90px;text-align:center;}
+.certFooterLabel{font-family:"Inter",sans-serif;font-size:0.38rem;color:rgba(201,168,76,0.7);text-transform:uppercase;letter-spacing:0.12em;text-align:center;}
+
+.certSeal{width:54px;height:54px;border-radius:50%;background:#11336a;border:2px solid #c9a84c;display:flex;align-items:center;justify-content:center;box-shadow:0 0 12px rgba(201,168,76,0.25);overflow:hidden;}
+
+.certId{position:absolute;bottom:10px;right:16px;font-size:0.38rem;font-family:monospace;color:rgba(201,168,76,0.35);z-index:10;}
+
+/* ACTIONS */
+.certActions{display:flex;gap:0.5rem;flex-wrap:wrap}
+
+@media(max-width:900px){.certGrid{grid-template-columns:1fr}}
+@media(max-width:640px){.certActions{flex-direction:column}.certStudentName{font-size:1.8rem;}.certMainTitle{font-size:1rem;}}

@@ -1,0 +1,89 @@
+/* ============================================================
+   Tomorrow Skills — STUDENT DASHBOARD
+   Light, Professional, Enterprise-Grade
+   ============================================================ */
+
+.page { display: flex; flex-direction: column; gap: 2rem; }
+.header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.headerTitle { font-size: 1.6rem; font-weight: 800; font-family: 'Inter', sans-serif; letter-spacing: -0.03em; color: var(--text-main); }
+.headerSubtitle { font-size: 0.88rem; color: var(--text-secondary); margin-top: 0.3rem; }
+
+/* STATS */
+.statsGrid { display: grid; grid-template-columns: repeat(6,1fr); gap: 0.875rem; }
+.statCard { background: #fff; border: 1px solid var(--primary-border); border-radius: 8px; padding: 1rem 1.1rem; display: flex; align-items: center; gap: 0.875rem; transition: box-shadow 0.15s; }
+.statCard:hover { box-shadow: var(--shadow-md); }
+.statIcon { width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; background: var(--primary-dark); }
+.statValue { font-size: 1.3rem; font-weight: 800; font-family: 'Inter', sans-serif; color: var(--text-main); letter-spacing: -0.03em; line-height: 1; }
+.statLabel { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem; font-weight: 500; }
+
+/* LAYOUT */
+.mainGrid { display: grid; grid-template-columns: 1fr 340px; gap: 1.5rem; }
+.leftCol { display: flex; flex-direction: column; gap: 1.5rem; }
+.rightCol { display: flex; flex-direction: column; gap: 1.5rem; }
+.section { background: #fff; border: 1px solid var(--primary-border); border-radius: 8px; padding: 1.5rem; }
+.sectionTitle { font-size: 0.9rem; font-weight: 700; font-family: 'Inter', sans-serif; margin-bottom: 1.1rem; color: var(--text-main); letter-spacing: -0.01em; }
+
+/* CURRENT COURSE */
+.currentCourse { display: flex; flex-direction: column; gap: 1.25rem; }
+.currentCourseTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.currentCourseTitle { font-size: 1.1rem; font-weight: 700; margin: 0.35rem 0 0.2rem; letter-spacing: -0.02em; color: var(--text-main); }
+.currentCourseModule { font-size: 0.85rem; color: var(--text-secondary); }
+.currentCourseProgress {}
+.modulesList { display: flex; flex-direction: column; gap: 0.4rem; }
+.moduleItem { display: flex; align-items: center; gap: 0.875rem; padding: 0.7rem 0.9rem; background: var(--primary-dark); border: 1px solid var(--primary-border); border-radius: 7px; transition: all 0.15s; }
+.moduleActive { background: #000 !important; border-color: #000 !important; }
+.moduleActive .moduleNum, .moduleActive .moduleTitle { color: rgba(255,255,255,0.7) !important; }
+.moduleActive .moduleTitle { color: #fff !important; }
+.moduleLocked { opacity: 0.45; }
+.moduleIcon { font-size: 0.95rem; flex-shrink: 0; }
+.moduleInfo { flex: 1; }
+.moduleNum { font-size: 0.68rem; color: var(--text-muted); margin-bottom: 0.12rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+.moduleTitle { font-size: 0.875rem; font-weight: 600; color: var(--text-main); }
+
+/* EXAMS */
+.examsList { display: flex; flex-direction: column; gap: 0.6rem; }
+.examCard { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: var(--primary-dark); border: 1px solid var(--primary-border); border-radius: 8px; padding: 0.9rem 1.1rem; transition: box-shadow 0.15s; }
+.examCard:hover { box-shadow: var(--shadow-sm); }
+.examLeft { display: flex; align-items: center; gap: 0.875rem; }
+.examDate { display: flex; flex-direction: column; align-items: center; background: #fff; border: 1px solid var(--primary-border); border-radius: 7px; padding: 0.5rem 0.7rem; min-width: 48px; }
+.examDay { font-size: 1.2rem; font-weight: 800; font-family: 'Inter', sans-serif; color: var(--text-main); line-height: 1; letter-spacing: -0.03em; }
+.examMonth { font-size: 0.6rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.07em; font-weight: 600; }
+.examTitle { font-size: 0.88rem; font-weight: 700; margin-bottom: 0.2rem; color: var(--text-main); }
+.examMeta { font-size: 0.75rem; color: var(--text-muted); }
+
+/* QUICK ACTIONS */
+.quickActions { display: flex; flex-direction: column; gap: 0.3rem; }
+.quickAction { display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.75rem; border-radius: 7px; background: var(--primary-dark); border: 1px solid var(--primary-border); font-size: 0.875rem; color: var(--text-secondary); transition: all 0.15s; text-decoration: none; font-weight: 500; }
+.quickAction:hover { background: var(--primary-deeper); color: var(--text-main); }
+.quickArrow { margin-left: auto; opacity: 0.35; font-size: 0.9rem; }
+
+/* ACTIVITY */
+.activityList { display: flex; flex-direction: column; gap: 0.75rem; }
+.activityItem { display: flex; gap: 0.75rem; padding: 0.6rem 0; border-bottom: 1px solid var(--primary-border); }
+.activityItem:last-child { border-bottom: none; }
+.activityIcon { font-size: 0.9rem; flex-shrink: 0; margin-top: 0.05rem; }
+.activityText { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5; }
+.activityTime { font-size: 0.72rem; color: var(--text-faint); margin-top: 0.15rem; display: block; }
+
+/* CERT PROGRESS */
+.certProgress { display: flex; flex-direction: column; gap: 0.4rem; }
+.certProgressIcon { font-size: 1.75rem; margin-bottom: 0.25rem; }
+
+/* RESPONSIVE */
+@media(max-width:1200px) {
+  .statsGrid { grid-template-columns: repeat(3,1fr); }
+  .mainGrid { grid-template-columns: 1fr; }
+}
+@media(max-width:640px) {
+  .statsGrid { grid-template-columns: repeat(2,1fr); }
+  .header { flex-direction: column; }
+  .headerTitle { font-size: 1.3rem; }
+  .currentCourseTop { flex-direction: column; }
+  .examCard { flex-direction: column; align-items: flex-start; }
+}
+@media(max-width:400px) {
+  .statsGrid { grid-template-columns: 1fr 1fr; }
+  .statCard { padding: 0.75rem; }
+  .statValue { font-size: 1.1rem; }
+  .headerTitle { font-size: 1.15rem; }
+}

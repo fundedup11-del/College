@@ -1,0 +1,80 @@
+/* ============================================================
+   Tomorrow Skills — DASHBOARD LAYOUT
+   Light, Professional, Enterprise-Grade
+   ============================================================ */
+
+/* SHELL */
+.shell { display: flex; min-height: 100vh; background: var(--navy-800); }
+
+/* SIDEBAR */
+.sidebar { width: 260px; min-height: 100vh; background: var(--brand-navy); border-right: none; display: flex; flex-direction: column; flex-shrink: 0; position: sticky; top: 0; height: 100vh; overflow-y: auto; z-index: 100; transition: transform 0.3s ease; }
+.sidebarOpen { transition: transform 0.3s ease; }
+.sidebarHeader { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 1.25rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.sidebarLogo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; font-family: 'Inter', sans-serif; font-weight: 800; font-size: 1rem; color: #FFFFFF; letter-spacing: -0.02em; }
+.sidebarLogoIcon { width: 30px; height: 30px; background: var(--brand-gold); border-radius: 7px; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #fff; font-size: 0.82rem; flex-shrink: 0; }
+.sidebarLogo span span { font-weight: 400; color: var(--brand-gold); }
+.sidebarClose { display: none; background: none; border: none; color: rgba(255,255,255,0.5); font-size: 1rem; cursor: pointer; padding: 0.25rem; line-height: 1; }
+.sidebarClose:hover { color: #fff; }
+.sidebarNav { flex: 1; padding: 1rem 0.875rem; display: flex; flex-direction: column; gap: 0.15rem; }
+.sidebarSection { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; color: rgba(255,255,255,0.3); padding: 0.9rem 0.5rem 0.4rem; text-transform: uppercase; font-family: 'Inter', sans-serif; }
+.sidebarLink { display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0.75rem; border-radius: 8px; color: rgba(255,255,255,0.65); font-size: 0.875rem; font-weight: 500; text-decoration: none; transition: all 0.15s; position: relative; }
+.sidebarLink:hover { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.95); }
+.sidebarLinkActive { background: rgba(201,150,90,0.15) !important; color: var(--brand-gold) !important; font-weight: 600; border-left: 3px solid var(--brand-gold); margin-left: -3px; padding-left: calc(0.75rem); }
+.sidebarLinkIcon { font-size: 0.95rem; width: 20px; text-align: center; flex-shrink: 0; }
+.sidebarLinkDot { width: 5px; height: 5px; background: var(--brand-gold); border-radius: 50%; margin-left: auto; }
+.sidebarFooter { padding: 1rem 1.25rem 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 0.9rem; }
+.sidebarLevel { display: flex; flex-direction: column; gap: 0.5rem; }
+.sidebarLevelInfo { display: flex; justify-content: space-between; font-size: 0.78rem; color: rgba(255,255,255,0.5); }
+.sidebarLogout { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: rgba(255,255,255,0.5); padding: 0.55rem 0.75rem; border-radius: 8px; background: transparent; border: 1px solid rgba(255,255,255,0.12); transition: all 0.15s; text-decoration: none; font-family: 'Inter', sans-serif; font-weight: 500; }
+.sidebarLogout:hover { color: #ff6b6b; border-color: rgba(255,107,107,0.3); background: rgba(255,107,107,0.08); }
+
+/* OVERLAY */
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 99; display: none; }
+
+/* MAIN */
+.main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+
+/* TOPBAR */
+.topbar { height: 58px; background: #fff; border-bottom: 1px solid var(--primary-border); display: flex; align-items: center; gap: 1rem; padding: 0 1.5rem; position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 rgba(27,45,79,0.05); }
+.menuBtn { display: none; flex-direction: column; gap: 4px; background: transparent; border: none; cursor: pointer; padding: 0.6rem; margin: -0.2rem; position: relative; z-index: 9999; touch-action: manipulation; }
+.menuBtn span { display: block; width: 20px; height: 1.5px; background: var(--brand-navy); border-radius: 2px; transition: all 0.3s; }
+.topbarSearch { flex: 1; display: flex; align-items: center; gap: 0.6rem; background: var(--primary-dark); border: 1px solid var(--primary-border); border-radius: 8px; padding: 0.45rem 0.9rem; max-width: 420px; }
+.topbarSearch span { font-size: 0.85rem; color: var(--text-muted); }
+.topbarSearchInput { background: none; border: none; outline: none; color: var(--text-main); font-size: 0.875rem; width: 100%; font-family: 'Inter', sans-serif; }
+.topbarSearchInput::placeholder { color: var(--text-muted); }
+.topbarRight { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; }
+.topbarAvatar { width: 32px; height: 32px; border-radius: 50%; background: var(--brand-navy); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.72rem; color: #fff; cursor: pointer; border: 2px solid var(--brand-gold); }
+
+/* CONTENT */
+.content { flex: 1; padding: 2rem; overflow-y: auto; }
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+  .sidebar { position: fixed; left: 0; top: 0; transform: translateX(-100%); z-index: 100; box-shadow: none; }
+  .sidebarOpen { transform: translateX(0) !important; box-shadow: 4px 0 24px rgba(0,0,0,0.12) !important; }
+  .sidebarClose { display: block; }
+  .overlay { display: block; }
+  .menuBtn { display: flex; }
+  .content { padding: 1.25rem 1rem; }
+  .topbarSearch { max-width: none; flex: 1; }
+}
+@media(max-width:640px) {
+  .content { padding: 1rem 0.875rem; }
+  .topbar { padding: 0 1rem; height: 52px; }
+  .topbarSearch { display: none; }
+  .topbarRight { gap: 0.35rem; }
+}
+@media(max-width:480px) {
+  .content { padding: 0.875rem 0.75rem; }
+  .sidebarNav { padding: 0.75rem 0.625rem; }
+  .sidebarFooter { padding: 0.875rem 1rem 1.25rem; }
+}
+
+/* Additional Mobile-First Dashboard Fixes */
+@media(max-width: 768px) {
+  .sidebar { width: 280px; }
+
+  .content { padding: 1rem; }
+  .topbar { padding: 0 1rem; }
+  .main { overflow-x: hidden; width: 100vw; }
+}

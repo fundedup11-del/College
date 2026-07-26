@@ -1,0 +1,30 @@
+.page{display:flex;flex-direction:column;gap:2rem}
+.header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.title{font-size:1.6rem;font-weight:800;font-family:'Inter',sans-serif;letter-spacing:-0.03em;color:var(--text-main)}
+.subtitle{font-size:0.88rem;color:var(--text-secondary);margin-top:0.3rem}
+.sectionLabel{font-size:0.9rem;font-weight:700;font-family:'Inter',sans-serif;margin-bottom:1rem;color:var(--text-main);letter-spacing:-0.01em}
+.activeSection{display:flex;flex-direction:column;gap:1rem}
+.activeGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.activeCard{background:#fff;border:1px solid var(--primary-border);border-radius:8px;padding:1.5rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap;transition:box-shadow 0.15s}
+.activeCard:hover{box-shadow:var(--shadow-md)}
+.activeCardLeft{display:flex;gap:1rem;flex:1}
+.activeIcon{width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;background:var(--primary-dark);border:1px solid var(--primary-border)}
+.activeTitle{font-size:1rem;font-weight:700;margin:0.35rem 0 0.3rem;letter-spacing:-0.01em;color:var(--text-main)}
+.activeMeta{font-size:0.78rem;color:var(--text-muted);margin-bottom:0.75rem}
+.activeProgress{min-width:200px}
+.curriculumList{display:flex;flex-direction:column;gap:0.5rem}
+.currCard{background:#fff;border:1px solid var(--primary-border);border-radius:8px;padding:1.1rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:all 0.15s}
+.currCard:hover{border-color:var(--primary-border-hover);box-shadow:var(--shadow-sm)}
+.currCardActive{border-color:var(--text-main);background:var(--text-main)}
+.currCardActive .currTitle,.currCardActive .currCode,.currCardActive .currDetails{color:rgba(255,255,255,0.85) !important}
+.currCardActive .currTitle{color:#fff !important}
+.currLeft{display:flex;align-items:center;gap:1rem;flex:1}
+.currIcon{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;background:var(--primary-dark);border:1px solid var(--primary-border)}
+.currMeta{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.25rem}
+.currCode{font-size:0.68rem;color:var(--text-muted);font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:0.05em;font-weight:600}
+.currTitle{font-size:0.9rem;font-weight:600;margin-bottom:0.3rem;color:var(--text-main)}
+.currDetails{display:flex;gap:1rem;font-size:0.75rem;color:var(--text-muted);flex-wrap:wrap}
+.currRight{display:flex;align-items:center;gap:1rem;flex-shrink:0}
+.currPrice{font-size:1rem;font-weight:800;font-family:'Inter',sans-serif;color:var(--text-main);letter-spacing:-0.02em}
+@media(max-width:900px){.activeGrid{grid-template-columns:1fr}}
+@media(max-width:640px){.activeCard{flex-direction:column}.currCard{flex-direction:column;align-items:flex-start}.currRight{flex-direction:row}}
